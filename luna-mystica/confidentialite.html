@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Utilisation des données YouTube, autorisations Google et stockage local de Luna Mystica.">
+  <title>Politique de confidentialité · Luna Mystica</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sitehead"><nav class="wrap" aria-label="Navigation principale">
+  <a class="brand" href="./"><img src="logo.jpg" width="40" height="40" alt="">Luna Mystica</a>
+  <a href="./">Accueil</a>
+  <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+</nav></header>
+<main class="wrap policy">
+  <p class="eyebrow">Luna Mystica · application personnelle</p>
+  <h1>Politique de confidentialité</h1>
+  <p class="lead">Luna Mystica est une application de bureau utilisée par le propriétaire de la chaîne du même nom. Elle prépare les publications sur son ordinateur et contacte Google et YouTube lorsque les fonctions correspondantes sont utilisées.</p>
+  <section>
+    <h2>Données YouTube consultées</h2>
+    <p>L’application utilise les services API de YouTube. Elle consulte le nom et l’identifiant de la chaîne autorisée, les noms et identifiants des playlists et leur contenu. Elle consulte également les identifiants et métadonnées des vidéos de la chaîne, notamment les titres, tags, réglages de visibilité et de programmation, l’état du traitement et les informations relatives aux miniatures. Ces lectures servent à vérifier la destination, à repérer des doublons, à reprendre le travail et à contrôler le résultat.</p>
+  </section>
+  <section>
+    <h2>Autorisations Google OAuth</h2>
+    <ul>
+      <li><code>youtube.readonly</code> sert aux vérifications autonomes en lecture seule de la chaîne et des playlists.</li>
+      <li><code>youtube.force-ssl</code> permet à l’application de lire les informations nécessaires, de téléverser les vidéos confirmées, d’appliquer leurs réglages et leurs miniatures, de les ajouter à la playlist prévue et de les programmer. Cette portée Google autorise aussi des opérations plus larges. Le programme ne supprime aucune vidéo et limite ses modifications aux vidéos de la production en cours.</li>
+    </ul>
+    <p>Le propriétaire donne son consentement sur une page Google dans son navigateur. L’application ne demande ni ne stocke son mot de passe Google. Le renouvellement des jetons d’accès sert à maintenir l’autorisation tant que Google l’accepte.</p>
+  </section>
+  <section>
+    <h2>Stockage, conservation et partage</h2>
+    <p>Les jetons de lecture et d’écriture sont conservés dans deux fichiers distincts sur l’ordinateur, dans un dossier privé du compte Linux. Le dossier est réservé au propriétaire (permissions <code>700</code>) et les fichiers OAuth sont protégés par des permissions <code>600</code>. Ces permissions contrôlent l’accès local aux fichiers et ne constituent pas un chiffrement.</p>
+    <p>Le journal local conserve les empreintes des fichiers, les éléments du plan de publication, l’avancement, les identifiants YouTube et les références de reprise. Les rapports enregistrés avec la production peuvent contenir des titres, des identifiants et des liens. Ces fichiers sont conservés localement jusqu’à leur suppression par le propriétaire.</p>
+    <p>Après confirmation, les vidéos, miniatures et métadonnées prévues sont transmises à YouTube pour la publication. L’application ne transfère pas les jetons, rapports ou journaux vers GitHub Pages et ne partage pas de données utilisateur à des fins publicitaires. Les deux pages d’information sont hébergées par GitHub Pages, qui traite les requêtes de visite selon ses propres règles. Ces pages n’intègrent ni formulaire, ni outil de mesure d’audience, ni lecteur YouTube.</p>
+  </section>
+  <section>
+    <h2>Révoquer l’accès et effacer les données locales</h2>
+    <ol>
+      <li>Dans les <a href="https://myaccount.google.com/connections">connexions de votre compte Google</a>, sélectionnez Luna Mystica et retirez son accès. Pour réutiliser l’application, un nouveau consentement sera nécessaire.</li>
+      <li>Pour effacer les copies locales, fermez l’application, puis retirez ses fichiers de jetons et, selon vos besoins, le journal et les rapports de production. Dans le gestionnaire de fichiers, le dossier privé se trouve sous <code>~/.local/share/luna-mystica/youtube/</code>. Vous pouvez également supprimer les miniatures et les autres fichiers générés dans les dossiers de production.</li>
+    </ol>
+    <p>Supprimer le journal fait perdre l’historique de reprise. Supprimer les fichiers locaux ou révoquer l’autorisation ne supprime pas les vidéos, ni les programmations déjà enregistrées sur YouTube. Celles-ci se gèrent dans YouTube Studio.</p>
+  </section>
+  <section>
+    <h2>Règles applicables et contact</h2>
+    <p>L’utilisation des fonctions YouTube est soumise aux <a href="https://www.youtube.com/t/terms?hl=fr">conditions d’utilisation de YouTube</a>. Consultez les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a> et la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a> pour les services qu’ils fournissent.</p>
+    <p>Pour une question sur cette politique ou sur la suppression de données, utilisez les coordonnées publiques du <a href="https://github.com/dLepers">compte GitHub qui héberge ces pages</a>.</p>
+  </section>
+</main>
+<footer><div class="wrap"><a href="./">Accueil Luna Mystica</a></div></footer>
+</body>
+</html>
